@@ -1,0 +1,253 @@
+[
+  {
+    "question": "How many points does second place get?",
+    "expected": [
+      "18"
+    ],
+    "reply": "Second place gets 18 points [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 527
+  },
+  {
+    "question": "How many penalty points lead to a race ban?",
+    "expected": [
+      "twelve",
+      "12"
+    ],
+    "reply": "Twelve unexpired penalty points lead to a race ban [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 535
+  },
+  {
+    "question": "How wide can an F1 car be?",
+    "expected": [
+      "190"
+    ],
+    "reply": "An F1 car can be no more than 190 cm wide [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 321
+  },
+  {
+    "question": "What is the minimum weight of the car and driver?",
+    "expected": [
+      "724"
+    ],
+    "reply": "The car and driver must together weigh at least 724 kg as of 2026 [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 315
+  },
+  {
+    "question": "What colour band marks the soft tyre?",
+    "expected": [
+      "red"
+    ],
+    "reply": "Red [2].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 412
+  },
+  {
+    "question": "When was refuelling banned?",
+    "expected": [
+      "2010"
+    ],
+    "reply": "Refuelling was no longer permitted starting from 2010 [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 448
+  },
+  {
+    "question": "What is the maximum wheelbase?",
+    "expected": [
+      "340"
+    ],
+    "reply": "The maximum wheelbase is 340 cm [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 158
+  },
+  {
+    "question": "How many gear ratios are required since 2014?",
+    "expected": [
+      "8",
+      "eight"
+    ],
+    "reply": "Transmissions with 8 gear ratios are required in Formula 1 since 2014 [1, 2].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 433
+  },
+  {
+    "question": "How many sets of dry tyres are allowed on a race weekend?",
+    "expected": [
+      "13",
+      "thirteen"
+    ],
+    "reply": "13 dry tyres are allowed on a race weekend, though only 12 sets are allocated if the race weekend includes a sprint race [1, 2].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 522
+  },
+  {
+    "question": "How many seconds are added for a drive-through penalty in the last 5 laps?",
+    "expected": [
+      "twenty",
+      "20"
+    ],
+    "reply": "Twenty seconds will be added to the driver's total race time for a drive-through penalty incurred within the last 5 laps [2, 3].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 491
+  },
+  {
+    "question": "What is the maximum power of the MGU-K in 2026?",
+    "expected": [
+      "350"
+    ],
+    "reply": "The maximum power output of the MGU-K is 350kW [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 519
+  },
+  {
+    "question": "Since which year must cars have the halo?",
+    "expected": [
+      "2018"
+    ],
+    "reply": "Since 2018 [1].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 159
+  },
+  {
+    "question": "Who supplies the tyres?",
+    "expected": [
+      "pirelli"
+    ],
+    "reply": "Pirelli supplies the tyres [2, 5].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 524
+  },
+  {
+    "question": "Which flag means a driver is disqualified?",
+    "expected": [
+      "black"
+    ],
+    "reply": "A black flag orders a driver to return to the pit because they have been disqualified [1], and signifies that the driver has been disqualified from the race [3].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 478
+  },
+  {
+    "question": "Who is the fastest driver?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 256
+  },
+  {
+    "question": "What is the capital of France?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 0
+  },
+  {
+    "question": "Who won the 2023 championship?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 155
+  },
+  {
+    "question": "How much does a Pirelli tyre cost?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 525
+  },
+  {
+    "question": "What is the best pizza topping?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 368
+  },
+  {
+    "question": "How many sets of intermediate tyres are allowed?",
+    "expected": [
+      "4",
+      "four"
+    ],
+    "reply": "Competitors are allowed 4 intermediate tyre sets during a race weekend [1, 4].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 484
+  },
+  {
+    "question": "What does a white flag indicate?",
+    "expected": [
+      "slow"
+    ],
+    "reply": "A white flag indicates a slow-moving vehicle such as a retiring car, an ambulance, or a tow truck ahead on the track [2].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 480
+  },
+  {
+    "question": "What is the maximum height of an F1 car?",
+    "expected": [
+      "95"
+    ],
+    "reply": "An F1 car can be no more than 95 cm tall [2].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 249
+  },
+  {
+    "question": "How long must a nosebox withstand its force test?",
+    "expected": [
+      "30"
+    ],
+    "reply": "The nosebox must withstand its force test for 30 seconds [2].",
+    "retrieval_hit": true,
+    "correct": true,
+    "tokens": 306
+  },
+  {
+    "question": "What is the maximum width of the main body?",
+    "expected": [
+      "190"
+    ],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": false,
+    "correct": false,
+    "tokens": 160
+  },
+  {
+    "question": "What is the best F1 team of all time?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 225
+  },
+  {
+    "question": "How many calories are in a banana?",
+    "expected": [],
+    "reply": "I can't find that in the document.",
+    "retrieval_hit": null,
+    "correct": true,
+    "tokens": 246
+  }
+]
